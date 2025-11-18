@@ -1,5 +1,5 @@
 {
-  "name": "mcp-postgres-full-access",
+  "name": "@iflow-mcp/mcp-postgres-full-access",
   "version": "0.3.0",
   "description": "Full-access PostgreSQL server for Model Context Protocol with read/write capabilities and enhanced schema metadata",
   "license": "MIT",
